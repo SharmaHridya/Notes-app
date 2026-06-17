@@ -33,7 +33,7 @@ const CATEGORY_COLORS = {
 function ColorPicker({ noteId, currentColor, onClose }) {
   const dispatch = useDispatch();
   return (
-    <div className="absolute top-8 right-0 z-10 bg-white rounded-xl shadow-xl border border-gray-200 p-2 flex gap-1.5 flex-wrap w-40">
+    <div className="absolute top-8 right-0 z-10 bg-white rounded-xl shadow-xl border border-gray-200 p-2 flex gap-1.5 flex-wrap w-40 overflow-visible">
       {NOTE_COLORS.map((c) => (
         <button
           key={c}
@@ -70,7 +70,7 @@ export default function NoteCard({ note }) {
 
   return (
     <article
-      className={`relative rounded-2xl border overflow-hidden flex flex-col transition-shadow hover:shadow-lg group ${note.important ? 'ring-2 ring-amber-400' : 'ring-0'
+      className={`relative rounded-2xl border overflow-visible flex flex-col transition-shadow hover:shadow-lg group ${note.important ? 'ring-2 ring-amber-400' : 'ring-0'
         }`}
       style={{ background: note.color || '#ffffff', borderColor: note.color === '#ffffff' ? '#e5e7eb' : 'transparent' }}
     >
