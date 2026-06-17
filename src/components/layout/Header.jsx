@@ -1,8 +1,9 @@
 import React from 'react';
 import { useDispatch, useSelector } from 'react-redux';
-import { undo, redo } from '../../features/notesSlice';
+
 import { openAddModal } from '../../features/uiSlice';
 import { setSearch } from '../../features/filtersSlice';
+import { undo, redo } from '../../features/notesSlice';
 import {
   selectCanUndo,
   selectCanRedo,

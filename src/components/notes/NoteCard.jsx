@@ -6,9 +6,9 @@ import {
   toggleImportant,
   togglePin,
   setNoteColor,
-} from '../../features/notesSlice';
-import { openEditModal } from '../../features/uiSlice';
-import { showToast } from '../../features/uiSlice';
+} from '../../features/notesSlice'
+import { openEditModal } from '../../features/uiSlice'
+import { showToast } from '../../features/uiSlice'
 import { NOTE_COLORS } from '../../features/notesSlice';
 
 // ─── Helpers ────────────────────────────────────────────────────────────────────
@@ -70,9 +70,8 @@ export default function NoteCard({ note }) {
 
   return (
     <article
-      className={`relative rounded-2xl border overflow-hidden flex flex-col transition-shadow hover:shadow-lg group ${
-        note.important ? 'ring-2 ring-amber-400' : 'ring-0'
-      }`}
+      className={`relative rounded-2xl border overflow-hidden flex flex-col transition-shadow hover:shadow-lg group ${note.important ? 'ring-2 ring-amber-400' : 'ring-0'
+        }`}
       style={{ background: note.color || '#ffffff', borderColor: note.color === '#ffffff' ? '#e5e7eb' : 'transparent' }}
     >
       {/* ── Pin stripe on pinned notes ─────────── */}
@@ -213,13 +212,12 @@ function ActionBtn({ id, title, onClick, icon, active, danger }) {
       id={id}
       onClick={onClick}
       title={title}
-      className={`p-1.5 rounded-lg text-sm transition-colors ${
-        danger
-          ? 'hover:bg-red-50 hover:text-red-600'
-          : active
+      className={`p-1.5 rounded-lg text-sm transition-colors ${danger
+        ? 'hover:bg-red-50 hover:text-red-600'
+        : active
           ? 'bg-indigo-50 text-indigo-600'
           : 'hover:bg-gray-100 text-gray-500 hover:text-gray-700'
-      }`}
+        }`}
     >
       {icon}
     </button>

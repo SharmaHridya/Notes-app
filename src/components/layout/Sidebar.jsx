@@ -18,20 +18,18 @@ function NavItem({ id, label, icon, active, count, onClick }) {
     <button
       id={id}
       onClick={onClick}
-      className={`flex items-center justify-between w-full px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
-        active
+      className={`flex items-center justify-between w-full px-3 py-2 rounded-lg text-sm font-medium transition-colors ${active
           ? 'bg-indigo-50 text-indigo-700'
           : 'text-gray-600 hover:bg-gray-100 hover:text-gray-900'
-      }`}
+        }`}
     >
       <span className="flex items-center gap-2">
         {icon}
         {label}
       </span>
       {count !== undefined && (
-        <span className={`text-xs rounded-full px-2 py-0.5 font-semibold ${
-          active ? 'bg-indigo-100 text-indigo-700' : 'bg-gray-100 text-gray-500'
-        }`}>
+        <span className={`text-xs rounded-full px-2 py-0.5 font-semibold ${active ? 'bg-indigo-100 text-indigo-700' : 'bg-gray-100 text-gray-500'
+          }`}>
           {count}
         </span>
       )}
@@ -137,12 +135,11 @@ export default function Sidebar() {
               count={stats.byCategory[cat]}
               onClick={() => dispatch(setCategory(cat))}
               icon={
-                <span className={`w-2 h-2 rounded-full inline-block ${
-                  cat === 'Study' ? 'bg-blue-400' :
-                  cat === 'Work' ? 'bg-green-400' :
-                  cat === 'Personal' ? 'bg-pink-400' :
-                  'bg-gray-400'
-                }`} />
+                <span className={`w-2 h-2 rounded-full inline-block ${cat === 'Study' ? 'bg-blue-400' :
+                    cat === 'Work' ? 'bg-green-400' :
+                      cat === 'Personal' ? 'bg-pink-400' :
+                        'bg-gray-400'
+                  }`} />
               }
             />
           ))}
@@ -166,11 +163,10 @@ export default function Sidebar() {
               <button
                 key={t}
                 onClick={() => dispatch(setTag(tagFilter === t ? '' : t))}
-                className={`text-xs px-2 py-0.5 rounded-full border transition-colors ${
-                  tagFilter === t
+                className={`text-xs px-2 py-0.5 rounded-full border transition-colors ${tagFilter === t
                     ? 'bg-indigo-600 text-white border-indigo-600'
                     : 'bg-white text-gray-600 border-gray-200 hover:border-indigo-300 hover:text-indigo-600'
-                }`}
+                  }`}
               >
                 #{t}
               </button>
